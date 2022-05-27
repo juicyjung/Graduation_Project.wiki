@@ -10,10 +10,10 @@
 + Usually, in order to raise the level and rank in a game, you have to play the game online, **but in this game you have to run in real life**
 + It can be played anytime, anywhere with users from all over the world.
 
-### Elements of a PVP Game
+Elements of a PVP Game
 - 1:1 Race / Marathon to decide the winner and loser and rank them through the ranking system
 
-### Elements of an RPG
+Elements of an RPG
 - Raise the level through running and raise the avatar
 - Receive rewards, decorate your avatar at the store, and buy things that make you feel fulfilled
 
