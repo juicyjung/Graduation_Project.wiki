@@ -1,10 +1,10 @@
-#### Clothes recommendation
+## Clothes recommendation
 
-# Background and Necssity of Clothes recommendation
+### Background and Necssity of Clothes recommendation
 - Every morning everyone has a hard time deciding what to wear in the morning according to the temperature of the day
 - Currently, there are many apps related to clothes, and they recommend clothes according to the weather of the day, but there are no apps that recommend clothes based on the clothes they have in the closet, and they do not recommend them according to their preferences (casual, dandy, etc.).
 
-# Flow
+### Flow
 - The user's clothes are photographed.
 - Use OpenCV technology to remove the background of clothes.
 - Classify clothes by clothing recognition model CNN.
@@ -12,7 +12,7 @@
 - Today's weather information is obtained using the weather API.
 - recommend clothes according to the weather and preference of the day.
 
-# Technique
+### Technique
 - Data Crawling (for dataset)
   - Categorize images through web parsing
     - Item and utilization of clothes Seasonal classification
