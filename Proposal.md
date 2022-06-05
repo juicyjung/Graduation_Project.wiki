@@ -4,7 +4,7 @@
 
 By observing these foot conditions closely, we can also infer human disease relationships. Diseases usually associated with foot and gait include fractures, dislocations, foot fasciitis, epidermis, and lower body imbalance. Most of them are acquired diseases that cannot be easily identified with the naked eye unless accompanied by pain
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/336d19a2-bdc9-4f67-863a-f8bb8a9f9286/Untitled.png)
+![image](https://user-images.githubusercontent.com/83687471/172042223-cc76f95f-bdf2-49a1-9284-594a16a3ea87.png)
 
 It is known that about 20% of spinal and joint diseases are caused by wrong gait.
 
@@ -16,7 +16,7 @@ Most of them were apps that measured and recorded simple steps and exercise reco
 
 So We thought our project was competitive enough.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/74b2e39f-fb36-4b64-8300-c93117f616fc/Untitled.png)
+![image](https://user-images.githubusercontent.com/83687471/172042231-018f62d1-2e38-4395-9e91-0e87524282f1.png)
 
 Depending on the shape of the gait, the joint movement pattern, force, kinetic energy and positional energy during one cycle, and the surface that touches the ground will vary.
 
@@ -26,7 +26,7 @@ Several products have been released due to this need. But they are underutilized
 
 # Circuit of modules
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ae3181ff-9de5-4f44-973f-6eac32a68264/Untitled.png)
+![image](https://user-images.githubusercontent.com/83687471/172042240-456d9801-d2de-43a0-b9ba-1886927f35d5.png)
 
 Bluetooth Serial Module
 
@@ -56,11 +56,11 @@ A project that analyzes data collected in conjunction with a smartphone app with
 
 1. Foot progression angle
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b140c1ce-5c59-484e-8db3-8d59dd33595a/Untitled.png)
+![image](https://user-images.githubusercontent.com/83687471/172042249-2dc0d4d3-5f60-4331-9ac7-ca965e76dbc4.png)
 
-1. Plantar pressure patterns
+2. Plantar pressure patterns
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/113cb903-0893-440a-9c4e-8dae9fb58b87/Untitled.png)
+![image](https://user-images.githubusercontent.com/83687471/172042253-a040ecc0-9a2b-478d-915b-5b21f77738e1.png)
 
 Red : higher pressures than normal gait
 
@@ -70,7 +70,7 @@ Bule : lower pressures than normal gait
 
 (B) : Out-toeing gait
 
-1. Order of Pressure
+3. Order of Pressure
 
 Normal gait cycle : Rearfoot -> Midfoot -> Forefoot
 
