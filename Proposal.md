@@ -136,18 +136,18 @@ In the case of normal walking, the progression of the foot can be determined by 
 
 # Timeline
 
-7/1 ~ 8/31
+**7/1 ~ 8/31**
 * Hardware
 * Data Collection
 
-9/1 ~ 10/15
+**9/1 ~ 10/15**
 * Data Analysis
 
-10/16 ~ 11/1
+**10/16 ~ 11/1**
 * Data visualization	
 
-11/2 ~ 11/16
+**11/2 ~ 11/16**
 * Prototype
 
-11/17 ~
+**11/17 ~**
 * Testing
