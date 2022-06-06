@@ -201,3 +201,30 @@ Glicko-1
 
 + Enough data for learning(ex. Google MediaPipe) -> Machine Learning Required
 ***
+
+## 201735814 Kim seok jin - Real-time Posture correction program
+### Background & Necessity
++ Posture correction becomes important as the fourth industrial revolution increases the number of jobs sitting in front of computers for a long time
++ This raises the need for a real-time posture correction program
++ In addition, there are many non-IT companies that use Metaverse as their new business
++ A Study on the Possibility of Metaverse not only convergence with various entertainment industries but also in various games and education fields
+***
+
+### Technique
++ Extract skeleton using OpenPose API
++ It always corrects posture with a background program with two cameras
++ Alarm when it is determined that posture needs to be corrected
+***
+### Detailed Roll of Camera
+
++ 1.Side Camera - Determine Text Neck
+  + Front head angle less than 50 degrees , distance between the ear point and the shoulder(rf it's more than 2.5 cm, Text Neck)
++ 2.Front Camera - Determine Shoulder and neck asymmetry , assist with data from the front camera
+  + Use OpenPose's skeleton to determine symmetry
+  + Analysis of the length of the cheekbone, the distance between the chin and shoulder 
+  + If the length of the cheekbone is longer and the distance between the chin and the shoulder line is closer, judge it as a text neck
+***
+
+### Expectation effectiveness
++ Self-awareness and posture correction are more effective than posture correction by wearing aids
++ When use a laptop,this project can be commercialized by using a laptop camera and using only the side camera
